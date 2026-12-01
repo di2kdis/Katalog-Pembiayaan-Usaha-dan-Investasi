@@ -58,7 +58,7 @@ function openBrochure(id) {
   modalWhatsapp.href = waLink(p.name);
   modalContent.innerHTML = "";
   if (p.brochure) {
-    const src = `assets/brosur/${p.brochure}`;
+    const src = p.brochure;
     const isImage = /\.(png|jpe?g|webp|gif)$/i.test(p.brochure);
     if (isImage) {
       const img = document.createElement("img"); img.src = src; img.alt = `Brosur ${p.name}`; modalContent.appendChild(img);
