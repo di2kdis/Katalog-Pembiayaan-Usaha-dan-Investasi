@@ -5,12 +5,12 @@ const WHATSAPP_NUMBER = "6289687180686";
 // Contoh: "brosur-kreasi.pdf" atau "brosur-kur.jpg".
 // Jika belum ada file, biarkan brochure kosong.
 const products = [
-  { id:"kreasi", name:"Kreasi", category:"Pembiayaan Usaha", description:"Pembiayaan untuk membantu kebutuhan pengembangan usaha produktif.", brochure:"", fileType:"pdf" },
+  { id:"kreasi", name:"Kreasi", category:"Pembiayaan Usaha", description:"Pembiayaan untuk membantu kebutuhan pengembangan usaha produktif.", brochure:"brosur-kreasi.png", fileType:"png" },
   { id:"kur-syariah", name:"KUR Syariah", category:"Pembiayaan Usaha", description:"Pilihan pembiayaan untuk mendukung kebutuhan modal usaha mikro.", brochure:"", fileType:"pdf" },
-  { id:"kreasi-multi-guna", name:"Kreasi Multi Guna", category:"Pembiayaan Multiguna", description:"Pembiayaan multiguna dengan ketentuan sesuai produk yang berlaku.", brochure:"", fileType:"pdf" },
-  { id:"kupedes", name:"kupedes", category:"Pembiayaan Usaha", description:"Solusi pembiayaan untuk kebutuhan usaha.", brochure:"", fileType:"pdf" },
+  { id:"kreasi-multi-guna", name:"Kreasi Multi Guna", category:"Pembiayaan Multiguna", description:"Pembiayaan multiguna dengan ketentuan sesuai produk yang berlaku.", brochure:"brosur-kreasi-multiguna.png", fileType:"png" },
+  { id:"kupedes", name:"kupedes", category:"Pembiayaan Usaha", description:"Solusi pembiayaan untuk kebutuhan usaha.", brochure:"brosur-kupedes.png", fileType:"png" },
   { id:"amanah", name:"Amanah", category:"Lainnya", description:"Produk pembiayaan kendaraan dengan ketentuan yang berlaku.", brochure:"", fileType:"pdf" },
-  { id:"produk-lainnya", name:"Produk Mikro Lainnya", category:"Lainnya", description:"Tambahkan produk lain beserta brosur dan informasi resminya di file script.js.", brochure:"", fileType:"pdf" }
+  { id:"kreasi-ultramikro", name:"Produk Kreasi Ultra Mikro", category:"Usaha Mikro", description:"Untuk modal usaha UMKM", brochure:"brosur-kreasi-ultramikro.png", fileType:"png" }
 ];
 
 const grid = document.getElementById("productGrid");
