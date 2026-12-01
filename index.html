@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#087b45" />
+  <meta name="description" content="Katalog digital produk Mikro Pegadaian Area Kebayoran Baru." />
+  <title>Katalog Produk Mikro | Pegadaian Area Kebayoran Baru</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Beranda katalog">
+      <span class="brand-mark">P</span>
+      <span><strong>PEGADAIAN</strong><small>AREA KEBAYORAN BARU</small></span>
+    </a>
+    <a class="header-contact" id="headerWhatsapp" href="#" target="_blank" rel="noreferrer">Hubungi Kami <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">KATALOG DIGITAL • PRODUK MIKRO</p>
+        <h1>Temukan solusi pembiayaan untuk <em>usaha Anda.</em></h1>
+        <p class="hero-text">Jelajahi pilihan produk Mikro Pegadaian. Baca informasi dan lihat brosur produk dalam satu halaman.</p>
+        <a class="primary-btn" href="#katalog">Jelajahi Produk <span>↓</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-circle"></div><div class="art-card card-one">MIKRO<br/><b>Solusi Usaha</b></div>
+        <div class="art-card card-two"><span>✦</span><b>Lebih dekat<br/>dengan peluang</b></div>
+        <div class="art-line"></div>
+      </div>
+    </section>
+
+    <section class="intro" id="katalog">
+      <div>
+        <p class="eyebrow green">PILIH SESUAI KEBUTUHAN</p>
+        <h2>Katalog Produk Mikro</h2>
+        <p class="section-subtitle">Pilih kategori atau cari nama produk yang Anda butuhkan.</p>
+      </div>
+      <div class="search-wrap"><span>⌕</span><input id="searchInput" type="search" placeholder="Cari produk..." aria-label="Cari produk" /></div>
+    </section>
+
+    <nav class="filters" id="filters" aria-label="Filter kategori">
+      <button class="filter active" data-category="Semua">Semua Produk</button>
+      <button class="filter" data-category="Pembiayaan Usaha">Pembiayaan Usaha</button>
+      <button class="filter" data-category="Pembiayaan Multiguna">Pembiayaan Multiguna</button>
+      <button class="filter" data-category="Lainnya">Lainnya</button>
+    </nav>
+
+    <section class="product-grid" id="productGrid" aria-live="polite"></section>
+    <p class="empty-state" id="emptyState" hidden>Produk tidak ditemukan. Coba kata kunci lain.</p>
+
+    <section class="help-banner">
+      <div><p class="eyebrow">BUTUH INFORMASI LEBIH LANJUT?</p><h2>Kami siap membantu kebutuhan usaha Anda.</h2><p>Konsultasikan kebutuhan pembiayaan Anda dengan petugas Mikro Pegadaian.</p></div>
+      <a class="primary-btn light" id="bottomWhatsapp" href="#" target="_blank" rel="noreferrer">Konsultasi via WhatsApp <span>↗</span></a>
+    </section>
+  </main>
+
+  <footer><strong>PEGADAIAN</strong><span>Katalog digital Produk Mikro • Area Kebayoran Baru</span><small>Informasi pada katalog ini merupakan gambaran awal. Persyaratan, biaya, dan ketentuan mengikuti kebijakan resmi Pegadaian yang berlaku.</small></footer>
+
+  <div class="modal" id="brochureModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <section class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head"><div><p class="eyebrow green">BROSUR PRODUK</p><h2 id="modalTitle">Nama Produk</h2></div><button class="close-btn" id="closeModal" aria-label="Tutup">×</button></div>
+      <div class="modal-content" id="modalContent"></div>
+      <div class="modal-actions"><a class="secondary-btn" id="downloadLink" href="#" download>Unduh Brosur</a><a class="primary-btn" id="modalWhatsapp" href="#" target="_blank" rel="noreferrer">Tanya Petugas ↗</a></div>
+    </section>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
