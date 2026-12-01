@@ -1,0 +1,1 @@
+Masukkan file brosur PDF/JPG ke folder ini, lalu isi nama file tersebut pada properti brochure di script.js.
