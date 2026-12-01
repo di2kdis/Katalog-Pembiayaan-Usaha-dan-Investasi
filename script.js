@@ -1,5 +1,5 @@
 // Ganti nomor WhatsApp di bawah dengan nomor petugas, gunakan format 62 tanpa tanda + atau 0 di depan.
-const WHATSAPP_NUMBER = "6281234567890";
+const WHATSAPP_NUMBER = "6289687180686";
 
 // Ganti nama file brosur sesuai file yang Anda masukkan ke folder assets/brosur/.
 // Contoh: "brosur-kreasi.pdf" atau "brosur-kur.jpg".
@@ -8,7 +8,7 @@ const products = [
   { id:"kreasi", name:"Kreasi", category:"Pembiayaan Usaha", description:"Pembiayaan untuk membantu kebutuhan pengembangan usaha produktif.", brochure:"", fileType:"pdf" },
   { id:"kur-syariah", name:"KUR Syariah", category:"Pembiayaan Usaha", description:"Pilihan pembiayaan untuk mendukung kebutuhan modal usaha mikro.", brochure:"", fileType:"pdf" },
   { id:"kreasi-multi-guna", name:"Kreasi Multi Guna", category:"Pembiayaan Multiguna", description:"Pembiayaan multiguna dengan ketentuan sesuai produk yang berlaku.", brochure:"", fileType:"pdf" },
-  { id:"arrum", name:"Arrum", category:"Pembiayaan Usaha", description:"Solusi pembiayaan berbasis prinsip syariah untuk kebutuhan usaha.", brochure:"", fileType:"pdf" },
+  { id:"kupedes", name:"kupedes", category:"Pembiayaan Usaha", description:"Solusi pembiayaan untuk kebutuhan usaha.", brochure:"", fileType:"pdf" },
   { id:"amanah", name:"Amanah", category:"Lainnya", description:"Produk pembiayaan kendaraan dengan ketentuan yang berlaku.", brochure:"", fileType:"pdf" },
   { id:"produk-lainnya", name:"Produk Mikro Lainnya", category:"Lainnya", description:"Tambahkan produk lain beserta brosur dan informasi resminya di file script.js.", brochure:"", fileType:"pdf" }
 ];
